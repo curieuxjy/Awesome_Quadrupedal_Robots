@@ -961,6 +961,8 @@
 <details>
 <summary><b>Bipedal(Legged) Robots (Extended)</b></summary>
 
+> [embodied.guide](https://embodied.guide)
+
 > [HouseBots](https://housebots.com)
 
 > [Humanoid Guide](https://humanoid.guide)
