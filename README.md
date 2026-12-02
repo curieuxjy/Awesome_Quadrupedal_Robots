@@ -961,6 +961,8 @@
 <details>
 <summary><b>Bipedal(Legged) Robots (Extended)</b></summary>
 
+> [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
+
 > [embodied.guide](https://embodied.guide)
 
 > [HouseBots](https://housebots.com)
