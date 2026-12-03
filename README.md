@@ -649,6 +649,7 @@
 - [![](https://img.shields.io/badge/unitreerobotics-unitree_mujoco-black?style=flat-square&logo=github)](https://github.com/unitreerobotics/unitree_mujoco) <img src="https://img.shields.io/github/stars/unitreerobotics/unitree_mujoco?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/unitreerobotics-unitree_sdk2-black?style=flat-square&logo=github)](https://github.com/unitreerobotics/unitree_sdk2) <img src="https://img.shields.io/github/stars/unitreerobotics/unitree_sdk2?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/unitreerobotics-unitree_sdk2_python-black?style=flat-square&logo=github)](https://github.com/unitreerobotics/unitree_sdk2_python) <img src="https://img.shields.io/github/stars/unitreerobotics/unitree_sdk2_python?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/zbrteamo-unitree--sdk2--dds--doctor-black?style=flat-square&logo=github)](https://github.com/zbrteamo/unitree-sdk2-dds-doctor) <img src="https://img.shields.io/github/stars/zbrteamo/unitree-sdk2-dds-doctor?style=flat-square&color=yellow">
 </details>
 
 <details><summary><b>&nbsp;&nbsp;- Learning frameworks</b></summary>
