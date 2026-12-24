@@ -812,6 +812,7 @@
 
 <details><summary><b>Control</b></summary>
 
+- [![](https://img.shields.io/badge/abdumutalipabay0-itwalks-black?style=flat-square&logo=github)](https://github.com/abdumutalipabay0/itwalks) <img src="https://img.shields.io/github/stars/abdumutalipabay0/itwalks?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/ADVRHumanoids-horizon-black?style=flat-square&logo=github)](https://github.com/ADVRHumanoids/horizon) <img src="https://img.shields.io/github/stars/ADVRHumanoids/horizon?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/chvmp-champ-black?style=flat-square&logo=github)](https://github.com/chvmp/champ) <img src="https://img.shields.io/github/stars/chvmp/champ?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/chvmp-chicken_head-black?style=flat-square&logo=github)](https://github.com/chvmp/chicken_head) <img src="https://img.shields.io/github/stars/chvmp/chicken_head?style=flat-square&color=yellow">
