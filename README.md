@@ -972,6 +972,8 @@
 
 > [HumanoidStore](https://humanoidstore.co/?utm_source=awesome-quadrupedal-robots&utm_medium=listing)
 
+> [MechaLedger](https://mechaledger.com)
+
 > [Sourcebotics](https://sourcebotics.com/robots/humanoid-robots/)
 
 **Research** 📑
