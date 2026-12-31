@@ -978,6 +978,8 @@
 
 > [embodied.guide](https://embodied.guide)
 
+> [Global Robot Index: Humanoid Robots](https://globalrobotindex.com/en/best/humanoid?utm_source=awesome-quadrupedal-robots&utm_medium=listing&utm_campaign=robot_resources&utm_content=humanoid)
+
 > [HouseBots](https://housebots.com)
 
 > [Humanoid Guide](https://humanoid.guide)
