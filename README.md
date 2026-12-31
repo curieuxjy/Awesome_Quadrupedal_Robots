@@ -8,6 +8,7 @@
 
 ## Good to start 🧐
 - [Boston Dynamics Spot Robot | All of its Engineering SECRETS!](https://youtu.be/tfWbE_1eCZk)
+- [BotsTest AI Lab — Interactive Browser MuJoCo 4.2.0 WASM Robotics & Quadruped Simulation Workbench (74 Menagerie Models incl. Spot, Go2, Go1, A1, ANYmal, Barkour)](https://ai.botstest.com/)
 - [Development of quadruped walking robots: A review](https://doi.org/10.1016/j.asej.2020.11.005)
 - [Quadruped Robot Basics](https://youtu.be/O_2swSMecB4)
 - [Underactuated Robotics - Russ Tedrake - MIT](https://underactuated.csail.mit.edu/index.html)
